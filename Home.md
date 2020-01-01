@@ -1,3 +1,3 @@
 ## チャート
-- [PS版DQ4RTAチャート](psdq4rta-chart)
+- [PS版DQ4RTAチャート](PS版DQ4RTAチャート)
   - 乱数調整なし、ベホマズンチャート
