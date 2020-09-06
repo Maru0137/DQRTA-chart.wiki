@@ -233,7 +233,7 @@
 #### エンカウント歩数の初期値
 init = (10 + rand[0, 34) + rand[0, 46) ) * 256
 
-<iframe width="1026" height="634" seamless frameborder="0" scrolling="no" src="https://docs.google.com/spreadsheets/d/e/2PACX-1vTXeJAlkgeSmPjLx5Iba_wJOYZTZPF2ogaM8HoRQPh6rsHnuC8JOoa59xDOuAx4rU15BQB9uBtmxYf1/pubchart?oid=645371151&amp;format=image"></iframe>
+https://docs.google.com/spreadsheets/d/e/2PACX-1vTXeJAlkgeSmPjLx5Iba_wJOYZTZPF2ogaM8HoRQPh6rsHnuC8JOoa59xDOuAx4rU15BQB9uBtmxYf1/pubchart?oid=645371151&format=image
 
 #### 地形別のエンカウント歩数
 | 地形       | エンカウント歩数 | 倍率(vs草原) |
